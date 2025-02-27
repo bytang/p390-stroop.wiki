@@ -1,4 +1,4 @@
-Our final Stroop experiment will take the participant through the following stages in order:
+Our final Stroop experiment script will lead the participant through the following stages in order:
 
 1. Disclosure
 2. Main Instructions
