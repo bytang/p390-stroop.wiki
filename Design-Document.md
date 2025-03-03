@@ -20,4 +20,4 @@ As of 2025-02-27 the script is structured as follows:
 - Go through all trials
 - Export measurements to csv
 
-![stroop-flow drawio](https://github.com/user-attachments/assets/a54747a1-3219-448d-85d3-34dcaba4834f)
+![stroop-flow large](https://github.com/user-attachments/assets/c66ff986-f155-42cd-a2ef-ff82fc583a6d)
